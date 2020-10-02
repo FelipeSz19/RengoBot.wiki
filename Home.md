@@ -25,7 +25,7 @@ O que está escrito para o futuro do **RengoBot**?<br>
 `Nesta fase do Desenvolvimento eu vejo que o **RengoBot** precisa de um Espaço só seu então
 minha Equipe e Eu estamos trabalhando em seu próprio Painel onde Você poderá alterar tudo!`<br><br>
 Por que utilizar o **RengoBot** e não outros Bots?<br>
-`O RengoBot é uma junção de funções em um único Bot, assim tornando a vida mais fácil para os Donos!`<br><br>
+`O RengoBot é uma junção de várias funções em um único Bot, assim tornando a vida mais fácil para os Donos!`<br><br>
 
 
 
