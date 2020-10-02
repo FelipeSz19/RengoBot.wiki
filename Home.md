@@ -22,7 +22,7 @@ Existe alguma forma de utilizar o **RengoBot** dentro do meu Servidor?<br>
 `Na Data Atual (01/10/2020) ainda não existe uma forma de "Convidar" o RengoBot para seu servidor
 estou trabalhando em diversas atualizações para que Servidores pelo Mundo possam utiliza-lo!`<br><br>
 O que está escrito para o futuro do **RengoBot**?<br>
-`Nesta fase do Desenvolvimento eu vejo que o **RengoBot** precisa de um Espaço só seu então
+`Nesta fase do Desenvolvimento eu vejo que o RengoBot precisa de um Espaço só seu então
 minha Equipe e Eu estamos trabalhando em seu próprio Painel onde Você poderá alterar tudo!`<br><br>
 Por que utilizar o **RengoBot** e não outros Bots?<br>
 `O RengoBot é uma junção de várias funções em um único Bot, assim tornando a vida mais fácil para os Donos!`<br><br>
