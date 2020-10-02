@@ -26,6 +26,8 @@ O que está escrito para o futuro do **RengoBot**?<br>
 minha Equipe e Eu estamos trabalhando em seu próprio Painel onde Você poderá alterar tudo!`<br><br>
 Por que utilizar o **RengoBot** e não outros Bots?<br>
 `O RengoBot é uma junção de várias funções em um único Bot, assim tornando a vida mais fácil para os Donos!`<br><br>
+Em quais plataforma o **RengoBot** está disponível?<br>
+`O RengoBot está disponível na Twitch e no Discord!`
 
 
 
