@@ -30,7 +30,9 @@ Em quais plataforma o **RengoBot** está disponível?<br>
 `O RengoBot está disponível na Twitch e no Discord!`<br><br>
 Quanto vou ter que pagar? Para utilizar o **RengoBot**.<br>
 `Nada, nenhum dos recursos do RengoBot é pago! O objetivo é ajudar a comunidade com sistemas de qualidade
-e totalmente de graça!`
+e totalmente de graça!`<br><br>
+Quer ficar por dentro das novidades do **RengoBot**?<br>
+`Entre em nosso servidor do Discord: <link em breve>!`
 
 
 
