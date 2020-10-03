@@ -4,8 +4,6 @@
 
 O que é o **RengoBot**?<br>
 `RengoBot é um bot de Discord/Twitch que ajuda os criadores de conteúdo a gerenciar suas comunidades!`<br><br>
-Por que o nome **RengoBot**?<br>
-`Esse bot inicialmente era para o Venrar um amigo Streamer que é Main Rengar dai vem o "Rengo".`<br><br>
 Por que decidiu liberar a **Source**?<br>
 `Eu penso que com a liberação do Código podem existir outros Bot's com o DNA RengoBot.`<br><br>
 Do que o **RengoBot** é capaz?<br>
