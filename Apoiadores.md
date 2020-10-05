@@ -1,4 +1,4 @@
-<div aling="center">
+<div align="center">
 # Apoiadores do Projeto<br><br>
 </div>
 
