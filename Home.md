@@ -15,6 +15,7 @@ Do que o **RengoBot** é capaz?<br>
 * Contador de Status
 * Sistema de Suporte
 * Hook com (Twitch, Twitter, Youtube)
+* Sistema de XP
 
 Existe alguma forma de utilizar o **RengoBot** dentro do meu Servidor?<br>
 `Na Data Atual (01/10/2020) ainda não existe uma forma de "Convidar" o RengoBot para seu servidor
