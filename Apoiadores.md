@@ -1,5 +1,5 @@
 <div align="center">
-# Apoiadores do Projeto<br><br>
+<h1>Apoiadores do Projeto</h1><br><br>
 </div>
 
 **Streamers**
