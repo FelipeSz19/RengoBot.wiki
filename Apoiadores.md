@@ -5,6 +5,7 @@
 **Streamers**
 * Venrar (www.twitch.tv/venrar)
 * Ribolindo (www.twitch.tv/ribolindo)
+* Yukitero_Iumia (https://www.twitch.tv/yukitero_iumia)
 * ORengaar (https://www.twitch.tv/orengaar)
 
 **Desenvolvedores**
