@@ -9,5 +9,6 @@
 * ORengaar (https://www.twitch.tv/orengaar)
 
 **Desenvolvedores**
+* Marcy (Front-End Developer)
 * FelipeSz_19 (Idealizador/Desenvolvedor Chefe)
 * Blecauty (Community Manager)
